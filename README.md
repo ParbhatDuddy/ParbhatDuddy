@@ -25,8 +25,8 @@
 
 I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India**, currently building fintech and web platforms at **SIRCL Tech Pvt. Ltd.**
 
-> **Primary focus:** `Python (FastAPI)` · `PostgreSQL` · `Celery + Redis` · `React` · `TypeScript`  
-> **Also experienced with:** `Node.js` · `Express.js` · `Supabase` · `MongoDB` · `MySQL`
+> **Backend & Async:** `Python (FastAPI)` · `Node.js (Express.js)` · `Celery + Redis`  
+> **Data & Frontend:** `PostgreSQL` · `SQLAlchemy` · `Alembic` · `Supabase` · `MongoDB` · `MySQL` · `React` · `TypeScript`
 
 ---
 
@@ -39,7 +39,7 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
       <ul>
         <li>Structured REST APIs with <strong>FastAPI</strong>, <strong>Pydantic</strong>, and typed request/response schemas</li>
         <li>Rule-based evaluation engines (leverage, coverage, and margin ratio checks)</li>
-        <li>Also experienced building backend services with <strong>Node.js</strong> &amp; <strong>Express.js</strong></li>
+        <li>Server-side REST APIs, routing, auth, and payment backends using <strong>Node.js</strong> &amp; <strong>Express.js</strong></li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -58,7 +58,7 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
         <li><strong>Celery + Redis</strong> workers for data refresh &amp; document processing with retries/recovery jobs</li>
         <li>Third-party REST APIs (CIN company-data lookup &amp; financial statement analysis workflows)</li>
         <li>Relational modeling, query layers, and schema migrations with <strong>PostgreSQL</strong>, <strong>SQLAlchemy</strong> &amp; <strong>Alembic</strong></li>
-        <li>Also experienced with <strong>Supabase</strong>, <strong>MySQL</strong> &amp; <strong>MongoDB</strong></li>
+        <li>Data modeling and integration across <strong>Supabase</strong>, <strong>MySQL</strong> &amp; <strong>MongoDB</strong></li>
       </ul>
     </td>
     <td width="50%" valign="top">

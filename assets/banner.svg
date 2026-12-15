@@ -70,10 +70,10 @@
   <text x="1132" y="95" text-anchor="end" fill="#22c55e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">
     ● active
   </text>
-  <text x="842" y="132" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">primary  = [<tspan fill="#fafafa">"FastAPI"</tspan>, <tspan fill="#fafafa">"PostgreSQL"</tspan>]</text>
-  <text x="842" y="154" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">frontend = [<tspan fill="#fafafa">"React"</tspan>,   <tspan fill="#fafafa">"TypeScript"</tspan>]</text>
-  <text x="842" y="176" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">async_io = [<tspan fill="#fafafa">"Celery"</tspan>,  <tspan fill="#fafafa">"Redis"</tspan>]</text>
-  <text x="842" y="198" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">also_exp = [<tspan fill="#38bdf8">"Node.js"</tspan>, <tspan fill="#38bdf8">"Express"</tspan>]</text>
+  <text x="842" y="132" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">python   = [<tspan fill="#fafafa">"FastAPI"</tspan>,    <tspan fill="#fafafa">"Celery/Redis"</tspan>]</text>
+  <text x="842" y="154" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">node_js  = [<tspan fill="#fafafa">"Node.js"</tspan>,    <tspan fill="#fafafa">"Express.js"</tspan>]</text>
+  <text x="842" y="176" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">database = [<tspan fill="#fafafa">"PostgreSQL"</tspan>, <tspan fill="#fafafa">"MongoDB"</tspan>]</text>
+  <text x="842" y="198" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">frontend = [<tspan fill="#fafafa">"React"</tspan>,      <tspan fill="#fafafa">"TypeScript"</tspan>]</text>
 
   <!-- Bottom Stack Pill Strip -->
   <line x1="48" y1="242" x2="1152" y2="242" stroke="#27272a" stroke-opacity="0.7"/>
@@ -83,28 +83,28 @@
     Python · FastAPI
   </text>
 
-  <rect x="226" y="258" width="196" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
-  <text x="324" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
-    PostgreSQL · Alembic
+  <rect x="226" y="258" width="176" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="314" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    Node.js · Express
   </text>
 
-  <rect x="434" y="258" width="150" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
-  <text x="509" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
-    Celery + Redis
+  <rect x="414" y="258" width="182" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="505" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    PostgreSQL · Redis
   </text>
 
-  <rect x="596" y="258" width="176" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
-  <text x="684" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+  <rect x="608" y="258" width="174" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="695" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
     React · TypeScript
   </text>
 
-  <rect x="784" y="258" width="174" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
-  <text x="871" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
-    Razorpay · Docker
+  <rect x="794" y="258" width="166" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="877" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    Docker · Payments
   </text>
 
-  <rect x="970" y="258" width="182" height="32" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#3f3f46"/>
-  <text x="1061" y="279" text-anchor="middle" fill="#a1a1aa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">
+  <rect x="972" y="258" width="180" height="32" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#3f3f46"/>
+  <text x="1062" y="279" text-anchor="middle" fill="#a1a1aa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">
     parbhatduddy.in ↗
   </text>
 </svg>
