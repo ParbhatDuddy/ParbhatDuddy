@@ -45,8 +45,8 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
     <td width="50%" valign="top">
       <h4>💳 Billing, Auth &amp; Access Control</h4>
       <ul>
-        <li><strong>Razorpay</strong> subscription orders, webhook signature verification &amp; GST-compliant PDF invoicing</li>
-        <li>Plan-based and membership-based access control across dashboards &amp; deal rooms</li>
+        <li><strong>Razorpay</strong> subscription billing (webhook verification &amp; GST PDF invoices), plus <strong>Visma Pay</strong> &amp; <strong>Stripe</strong> integrations</li>
+        <li>Plan-based &amp; membership access control across <strong>borrower/lender dashboards</strong>, deal chat rooms &amp; AI assistant flows</li>
         <li><strong>JWT/session auth</strong> and <strong>Microsoft Graph OAuth</strong> integrations</li>
       </ul>
     </td>
@@ -63,7 +63,7 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
     <td width="50%" valign="top">
       <h4>🚀 Frontend, Testing &amp; Delivery</h4>
       <ul>
-        <li>Responsive lender dashboards and web interfaces using <strong>React</strong>, <strong>TypeScript</strong> &amp; <strong>Tailwind CSS</strong></li>
+        <li>Responsive borrower &amp; lender dashboards using <strong>React</strong>, <strong>TypeScript</strong> &amp; <strong>Tailwind CSS</strong></li>
         <li>Automated backend testing with <strong>pytest</strong> &amp; <strong>Testcontainers</strong></li>
         <li>Containerized delivery with <strong>Docker</strong>, <strong>Docker Compose</strong>, <strong>Nginx</strong> &amp; <strong>GitHub Actions</strong> to VPS</li>
       </ul>
@@ -104,6 +104,8 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
 
 **Integrations, DevOps & Testing**  
 ![Razorpay](https://img.shields.io/badge/Razorpay%20(Orders%20%26%20Webhooks)-18181b?style=for-the-badge&logo=razorpay&logoColor=3395FF)
+![Stripe](https://img.shields.io/badge/Stripe-18181b?style=for-the-badge&logo=stripe&logoColor=635BFF)
+![Visma Pay](https://img.shields.io/badge/Visma%20Pay-18181b?style=for-the-badge)
 ![MS Graph OAuth](https://img.shields.io/badge/Microsoft%20Graph%20OAuth-18181b?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-18181b?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-18181b?style=for-the-badge&logo=docker&logoColor=2496ED)
@@ -130,7 +132,7 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
 - Built Razorpay-based subscription billing with webhook signature verification, GST-compliant PDF invoicing and plan-based access control for a fintech platform.
 - Developed a rule-based credit-risk assessment module evaluating companies on leverage, coverage and margin ratios.
 - Built asynchronous Celery/Redis pipelines for company-data refresh and document processing, with retries and recovery jobs.
-- Delivered lender dashboards and deal rooms with membership-based access control and document sharing.
+- Delivered borrower-side company dashboards, lender dashboards, and membership-protected deal rooms with deal chat rooms, document sharing, and an in-platform AI assistant.
 - Worked on a FastAPI + PostgreSQL backend with automated tests and a GitHub Actions to Docker to VPS deployment pipeline.
 
 | Period | Milestone | Institution / Track |
