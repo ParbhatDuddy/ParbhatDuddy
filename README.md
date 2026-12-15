@@ -55,7 +55,8 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
     <td width="50%" valign="top">
       <h4>⚙️ Async Pipelines &amp; Databases</h4>
       <ul>
-        <li><strong>Celery + Redis</strong> workers for company-data refresh &amp; document processing with retries/recovery jobs</li>
+        <li><strong>Celery + Redis</strong> workers for data refresh &amp; document processing with retries/recovery jobs</li>
+        <li>Third-party REST APIs (CIN company-data lookup &amp; financial statement analysis workflows)</li>
         <li>Relational modeling, query layers, and schema migrations with <strong>PostgreSQL</strong>, <strong>SQLAlchemy</strong> &amp; <strong>Alembic</strong></li>
         <li>Also experienced with <strong>Supabase</strong>, <strong>MySQL</strong> &amp; <strong>MongoDB</strong></li>
       </ul>
@@ -132,6 +133,7 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
 - Built Razorpay-based subscription billing with webhook signature verification, GST-compliant PDF invoicing and plan-based access control for a fintech platform.
 - Developed a rule-based credit-risk assessment module evaluating companies on leverage, coverage and margin ratios.
 - Built asynchronous Celery/Redis pipelines for company-data refresh and document processing, with retries and recovery jobs.
+- Integrated third-party company registry (CIN-based lookup) and financial statement analysis APIs into onboarding and underwriting workflows.
 - Delivered borrower-side company dashboards, lender dashboards, and membership-protected deal rooms with deal chat rooms, document sharing, and an in-platform AI assistant.
 - Worked on a FastAPI + PostgreSQL backend with automated tests and a GitHub Actions to Docker to VPS deployment pipeline.
 
