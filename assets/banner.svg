@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#0f0f13"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 140) rotate(25) scale(520 260)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 180) scale(300 220)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="url(#bgGrad)" stroke="#27272a"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#glowLeft)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#glowRight)"/>
+
+  <!-- Top Terminal Header -->
+  <path d="M1 14C1 6.8203 6.8203 1 14 1H1186C1193.18 1 1199 6.8203 1199 14V44H1V14Z" fill="#111114"/>
+  <line x1="1" y1="44" x2="1199" y2="44" stroke="#27272a"/>
+
+  <!-- Window Controls -->
+  <circle cx="28" cy="22.5" r="5" fill="#3f3f46"/>
+  <circle cx="46" cy="22.5" r="5" fill="#3f3f46"/>
+  <circle cx="64" cy="22.5" r="5" fill="#3f3f46"/>
+
+  <!-- Terminal Breadcrumb -->
+  <text x="90" y="27" fill="#a1a1aa" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.4">
+    ~/parbhatduddy — full-stack-developer
+  </text>
+
+  <!-- Top-Right Pill -->
+  <rect x="886" y="10" width="266" height="25" rx="12.5" fill="#18181b" stroke="#27272a"/>
+  <circle cx="904" cy="22.5" r="4" fill="#22c55e"/>
+  <text x="918" y="26.5" fill="#e4e4e7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">
+    SIRCL TECH · SIRSA, INDIA
+  </text>
+
+  <!-- Main Content -->
+  <text x="48" y="96" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="3.5">
+    [ BACKEND-LEANING FULL-STACK DEVELOPER ]
+  </text>
+
+  <text x="46" y="152" fill="#fafafa" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">
+    PARBHAT DUDDY
+  </text>
+
+  <text x="48" y="188" fill="#d4d4d8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    I build web apps and backend systems:
+  </text>
+  <text x="48" y="213" fill="#a1a1aa" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    APIs, payments and billing, async pipelines and dashboards.
+  </text>
+
+  <!-- Right Side Minimal Code Telemetry Card -->
+  <rect x="822" y="74" width="330" height="148" rx="10" fill="#111114" stroke="#27272a"/>
+  <rect x="822.5" y="74.5" width="329" height="32" rx="9.5" fill="#16161b"/>
+  <text x="842" y="95" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">
+    core_profile.py
+  </text>
+  <text x="1132" y="95" text-anchor="end" fill="#22c55e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">
+    ● active
+  </text>
+  <text x="842" y="132" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">primary  = [<tspan fill="#fafafa">"FastAPI"</tspan>, <tspan fill="#fafafa">"PostgreSQL"</tspan>]</text>
+  <text x="842" y="154" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">frontend = [<tspan fill="#fafafa">"React"</tspan>,   <tspan fill="#fafafa">"TypeScript"</tspan>]</text>
+  <text x="842" y="176" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">async_io = [<tspan fill="#fafafa">"Celery"</tspan>,  <tspan fill="#fafafa">"Redis"</tspan>]</text>
+  <text x="842" y="198" fill="#a1a1aa" xml:space="preserve" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5">also_exp = [<tspan fill="#38bdf8">"Node.js"</tspan>, <tspan fill="#38bdf8">"Express"</tspan>]</text>
+
+  <!-- Bottom Stack Pill Strip -->
+  <line x1="48" y1="242" x2="1152" y2="242" stroke="#27272a" stroke-opacity="0.7"/>
+
+  <rect x="48" y="258" width="166" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="131" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    Python · FastAPI
+  </text>
+
+  <rect x="226" y="258" width="196" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="324" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    PostgreSQL · Alembic
+  </text>
+
+  <rect x="434" y="258" width="150" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="509" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    Celery + Redis
+  </text>
+
+  <rect x="596" y="258" width="176" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="684" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    React · TypeScript
+  </text>
+
+  <rect x="784" y="258" width="174" height="32" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="871" y="279" text-anchor="middle" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600">
+    Razorpay · Docker
+  </text>
+
+  <rect x="970" y="258" width="182" height="32" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#3f3f46"/>
+  <text x="1061" y="279" text-anchor="middle" fill="#a1a1aa" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">
+    parbhatduddy.in ↗
+  </text>
+</svg>
