@@ -135,7 +135,7 @@ I'm a **backend-leaning Full-Stack Developer** based in **Sirsa, Haryana, India*
 - Built asynchronous Celery/Redis pipelines for company-data refresh and document processing, with retries and recovery jobs.
 - Integrated third-party company registry (CIN-based lookup) and financial statement analysis APIs into onboarding and underwriting workflows.
 - Delivered borrower-side company dashboards, lender dashboards, and membership-protected deal rooms with deal chat rooms, document sharing, and an in-platform AI assistant.
-- Built server-side Node.js APIs with Visma Pay and Stripe payment integrations for a Finland-based food ordering and delivery platform.
+- Built server-side Node.js APIs with Visma Pay and Stripe payment integrations for a food ordering and delivery platform.
 - Worked on a FastAPI + PostgreSQL backend with automated tests and a GitHub Actions to Docker to VPS deployment pipeline.
 
 | Period | Milestone | Institution / Track |
